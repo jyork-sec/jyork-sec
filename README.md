@@ -18,7 +18,7 @@ Currently pursuing my **B.S. in Cybersecurity** at William Woods University and 
 - **[`network-security-portfolio`](https://github.com/jyork-sec/network-security-portfolio)** — Hands-on cybersecurity & network security home lab write-ups, hardening baselines, reference notes, and diagnostic scripts.
 
 ### Home Lab & Learning Roadmap
-- [ ] **TCP/IP & Packet Analysis:** Capturing and dissecting TCP handshakes, DNS, and HTTP/TLS traffic
+- [x] **TCP/IP & Packet Analysis:** Capturing and dissecting TCP handshakes, DNS, and HTTP/TLS traffic ([Lab 01](https://github.com/jyork-sec/network-security-portfolio/blob/main/labs/01-packet-capture-protocol-analysis/README.md))
 - [ ] **Linux / Ubuntu Hardening:** Host firewall baselines, SSH key-only access, permissions, and service auditing
 - [ ] **Authentication & IAM Lab:** Access controls, least privilege, and failed-login investigation
 - [ ] **Security Monitoring & Log Analysis:** Centralizing logs, SIEM basics, and alert triage write-ups

@@ -1,4 +1,4 @@
-# Hi, I'm Jacob York (`SleepySki`)
+# Hi, I'm Jacob York (`jyork-sec`)
 
 **Cybersecurity Student | Operations & Incident Coordination | Network Security Home Lab**
 
@@ -15,7 +15,7 @@ Currently pursuing my **B.S. in Cybersecurity** at William Woods University and 
 - **Scripting & Analysis:** Python fundamentals, Bash, structured data analysis, and root-cause troubleshooting
 
 ### Featured Repository
-- **[`network-security-portfolio`](https://github.com/SleepySki/network-security-portfolio)** — Hands-on cybersecurity & network security home lab write-ups, hardening baselines, reference notes, and diagnostic scripts.
+- **[`network-security-portfolio`](https://github.com/jyork-sec/network-security-portfolio)** — Hands-on cybersecurity & network security home lab write-ups, hardening baselines, reference notes, and diagnostic scripts.
 
 ### Home Lab & Learning Roadmap
 - [ ] **TCP/IP & Packet Analysis:** Capturing and dissecting TCP handshakes, DNS, and HTTP/TLS traffic

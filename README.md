@@ -14,8 +14,11 @@ Currently pursuing my **B.S. in Cybersecurity** at William Woods University and 
 - **Security Operations & IAM:** Authentication & access management, log analysis, security monitoring / SIEM concepts, incident response workflows, and NIST frameworks
 - **Scripting & Analysis:** Python fundamentals, Bash, structured data analysis, and root-cause troubleshooting
 
-### Featured Repository
+### Featured Repository & Training
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-jacobyorkd97-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14)](https://tryhackme.com/p/jacobyorkd97)
+
 - **[`network-security-portfolio`](https://github.com/jyork-sec/network-security-portfolio)** — Hands-on cybersecurity & network security home lab write-ups, hardening baselines, reference notes, and diagnostic scripts.
+- **[TryHackMe Learning Tracker](https://github.com/jyork-sec/network-security-portfolio/tree/main/notes/tryhackme)** — Original room notes, commands practiced, and defensive takeaways alongside my [TryHackMe profile](https://tryhackme.com/p/jacobyorkd97).
 
 ### Home Lab & Learning Roadmap
 - [x] **TCP/IP & Packet Analysis:** Capturing and dissecting TCP handshakes, DNS, and HTTP/TLS traffic ([Lab 01](https://github.com/jyork-sec/network-security-portfolio/blob/main/labs/01-packet-capture-protocol-analysis/README.md))

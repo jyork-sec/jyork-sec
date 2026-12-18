@@ -1,24 +1,30 @@
-# Hi, I'm Jake (`SleepySki`)
+# Hi, I'm Jacob York (`SleepySki`)
 
-I'm learning the fundamentals of **network security** and documenting my progress through hands-on labs, packet analysis write-ups, and small automation scripts.
+**Cybersecurity Student | Operations & Incident Coordination | Network Security Home Lab**
 
-## Focus Areas
-- **Networking Fundamentals:** TCP/IP, OSI model, subnetting, routing, DNS, DHCP, and ARP
-- **Traffic & Packet Analysis:** Capturing and inspecting network traffic with Wireshark and `tcpdump`
-- **Linux Networking & Hardening:** Host firewalls (`ufw` / `nftables`), SSH hardening, service auditing, and log analysis
-- **Home Lab Engineering:** Building isolated virtual networks to safely test attacks, defenses, and monitoring
+I'm transitioning into **cybersecurity and network security** with 6+ years of experience operating in high-accountability, regulated environments — including real-time multi-system monitoring and incident coordination at **BNSF Railway** and technical authentication/access troubleshooting in healthcare EDI (**Jopari Solutions**).
 
-## Featured Portfolio
-- **[`network-security-portfolio`](https://github.com/SleepySki/network-security-portfolio)** — Structured lab write-ups, defensive takeaways, reference notes, and network utility scripts.
-
-## Current Learning Roadmap
-- [ ] Core TCP/IP packet analysis (TCP handshake, DNS, HTTP/TLS)
-- [ ] Isolated home lab setup (VirtualBox/KVM internal network + firewalling)
-- [ ] Linux host hardening & SSH security baseline
-- [ ] Network scanning & service enumeration defense (understanding `nmap` output & firewall rules)
-- [ ] Network monitoring & intrusion detection basics (Zeek / Suricata)
-- [ ] Python & Bash scripting for network diagnostics and log parsing
+Currently pursuing my **B.S. in Cybersecurity** at William Woods University and the **Google Cybersecurity Professional Certificate**, while documenting my hands-on Linux, networking, and security home lab work here on GitHub.
 
 ---
 
-> *All security testing and lab documentation in my repositories is conducted exclusively in private, isolated lab environments or authorized training platforms.*
+### Core Technical Focus
+- **Networking & Protocols:** TCP/IP fundamentals, packet inspection (Wireshark / `tcpdump`), encryption & secure protocols
+- **Systems & Hardening:** Linux/Ubuntu administration, host firewalling (`ufw` / `nftables`), SSH & system hardening
+- **Security Operations & IAM:** Authentication & access management, log analysis, security monitoring / SIEM concepts, incident response workflows, and NIST frameworks
+- **Scripting & Analysis:** Python fundamentals, Bash, structured data analysis, and root-cause troubleshooting
+
+### Featured Repository
+- **[`network-security-portfolio`](https://github.com/SleepySki/network-security-portfolio)** — Hands-on cybersecurity & network security home lab write-ups, hardening baselines, reference notes, and diagnostic scripts.
+
+### Home Lab & Learning Roadmap
+- [ ] **TCP/IP & Packet Analysis:** Capturing and dissecting TCP handshakes, DNS, and HTTP/TLS traffic
+- [ ] **Linux / Ubuntu Hardening:** Host firewall baselines, SSH key-only access, permissions, and service auditing
+- [ ] **Authentication & IAM Lab:** Access controls, least privilege, and failed-login investigation
+- [ ] **Security Monitoring & Log Analysis:** Centralizing logs, SIEM basics, and alert triage write-ups
+- [ ] **Network Scanning & Vulnerability Basics:** Understanding enumeration, exposure reduction, and remediation documentation
+- [ ] **Python & Bash Automation:** Small scripts for log parsing and network diagnostics
+
+---
+
+> *All security labs and testing documented in my repositories are conducted exclusively in private, isolated home lab environments or authorized training platforms.*

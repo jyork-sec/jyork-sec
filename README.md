@@ -23,7 +23,7 @@ Currently pursuing my **B.S. in Cybersecurity** at William Woods University and 
 - [ ] **Authentication & IAM Lab:** Access controls, least privilege, and failed-login investigation
 - [ ] **Security Monitoring & Log Analysis:** Centralizing logs, SIEM basics, and alert triage write-ups
 - [ ] **Network Scanning & Vulnerability Basics:** Understanding enumeration, exposure reduction, and remediation documentation
-- [ ] **Python & Bash Automation:** Small scripts for log parsing and network diagnostics
+- [x] **Python & Bash Automation:** Small scripts for log parsing and network diagnostics ([SSH Auth Log Analyzer](https://github.com/jyork-sec/network-security-portfolio/tree/main/tools-and-scripts/auth-log-analyzer))
 
 ---
 
